@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+Allow: /pricing
+Allow: /terms
+Allow: /privacy
+Allow: /blog/
+
+# Block private app routes
+Disallow: /dashboard
+Disallow: /register
+Disallow: /login
+Disallow: /websites
+Disallow: /content
+Disallow: /settings
+Disallow: /billing
+Disallow: /admin
+Disallow: /verify-email
+Disallow: /reset-password
+Disallow: /forgot-password
+
+# Block API
+Disallow: /api/
+
+# Block WordPress admin
+Disallow: /blog/wp-admin/
+Disallow: /blog/wp-includes/
+Disallow: /blog/xmlrpc.php
+
+# Sitemap
+Sitemap: https://blogcadence.com/sitemap.xml

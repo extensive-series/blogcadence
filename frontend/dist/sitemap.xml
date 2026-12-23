@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main app pages -->
+  <sitemap>
+    <loc>https://blogcadence.com/app-sitemap.xml</loc>
+    <lastmod>2026-03-19</lastmod>
+  </sitemap>
+
+  <!-- Blog posts (WordPress/Yoast) -->
+  <sitemap>
+    <loc>https://blogcadence.com/blog/sitemap_index.xml</loc>
+    <lastmod>2026-03-19</lastmod>
+  </sitemap>
+
+</sitemapindex>
